@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/drawable-v24/ic_launcher_foreground.xml" value="0.37864583333333335" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/drawable/ic_launcher_background.xml" value="0.37864583333333335" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/drawable/ic_main_wave.xml" value="0.37864583333333335" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/drawable/ic_main_wave_bottom.xml" value="0.37864583333333335" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/drawable/ic_make_wave.xml" value="0.37864583333333335" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/drawable/ic_make_wave_bottom.xml" value="0.37864583333333335" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/drawable/ic_manual_wave.xml" value="0.37864583333333335" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/drawable/ic_manual_wave_bottom.xml" value="0.37864583333333335" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/drawable/ic_speed_icon.xml" value="0.21875" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/drawable/ic_wave.xml" value="0.21875" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/drawable/ic_wave_bottom.xml" value="0.21875" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/layout/activity_before_alert_data.xml" value="0.20260416666666667" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/layout/activity_before_speed_data.xml" value="0.3625" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/layout/activity_before_timest_data.xml" value="0.24270833333333333" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/layout/activity_before_verified_data.xml" value="0.3625" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/layout/activity_before_vin_data.xml" value="0.3625" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/layout/activity_data_by_vin.xml" value="0.19895833333333332" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/layout/activity_data_print.xml" value="0.3625" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/layout/activity_data_query_print.xml" value="0.3625" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/layout/activity_login.xml" value="0.25" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/layout/activity_main.xml" value="0.3625" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/layout/activity_make_data.xml" value="0.25" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/layout/activity_manual_data.xml" value="0.36231884057971014" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/layout/activity_manual_entry.xml" value="0.25" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/layout/activity_show_all_data.xml" value="0.19895833333333332" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/layout/activity_table_test.xml" value="0.3625" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/layout/custom_dialog.xml" value="0.67" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/layout/post_item.xml" value="0.3625" />
+        <entry key="..\:/Users/dedsec995/Microservices-with-Spring-Boot/SpeedTime/app/src/main/res/layout/temp.xml" value="0.35733695652173914" />
+        <entry key="app/src/main/res/layout/activity_data_print.xml" value="0.10190217391304347" />
+        <entry key="app/src/main/res/layout/activity_data_print2.xml" value="0.19882246376811594" />
+        <entry key="app/src/main/res/layout/activity_main.xml" value="0.28894927536231885" />
+        <entry key="app/src/main/res/layout/activity_main2.xml" value="0.1828125" />
+        <entry key="app/src/main/res/layout/activity_make_data.xml" value="0.1828125" />
+        <entry key="app/src/main/res/layout/activity_manual_entry.xml" value="0.1828125" />
+        <entry key="app/src/main/res/layout/card_layout.xml" value="0.33697916666666666" />
+        <entry key="app/src/main/res/layout/custom_dialog.xml" value="0.1828125" />
+        <entry key="app/src/main/res/layout/post_item.xml" value="0.24583333333333332" />
+        <entry key="app/src/main/res/layout/test.xml" value="0.1828125" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="Android Studio default JDK" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>
